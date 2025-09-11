@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
+  darkMode: 'class',
   content: [
     './pages/**/*.{js,ts,jsx,tsx,mdx}',
     './components/**/*.{js,ts,jsx,tsx,mdx}',
@@ -20,6 +21,14 @@ module.exports = {
           800: '#9a3412',
           900: '#7c2d12',
         },
+        surface: {
+          light: '#ffffff',
+          dark: '#0b0f19'
+        },
+        text: {
+          light: '#0b1220',
+          dark: '#e5e7eb'
+        }
       },
     },
   },
